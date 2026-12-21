@@ -1,5 +1,8 @@
 # ShopeeFood Redesign — Mobile UI Showcase
 
+[![Live demo](https://img.shields.io/badge/live%20demo-shopeefood--showcase.vercel.app-F15736)](https://shopeefood-showcase.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-ShopeeFood--Redesign-191412?logo=github)](https://github.com/ichsanzakariya/ShopeeFood-Redesign)
+
 A static showcase website for a 30-screen ShopeeFood-style mobile redesign, exported from Figma and built as a fast, dependency-free site.
 
 🔗 **Live demo:** https://shopeefood-showcase.vercel.app
