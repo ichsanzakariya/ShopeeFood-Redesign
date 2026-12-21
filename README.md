@@ -61,7 +61,7 @@ vercel deploy --prod
 
 ## Sumber desain
 
-File Figma asli: https://www.figma.com/design/tinasPZQOAZGjm2rfiYyJd/Untitled
+File Figma asli: https://www.figma.com/design/D58gpkEeh7KeuXsv95I9D5/TIM-HILAL?node-id=0-1&p=f&t=GvgJ4MZvWJe0tdMk-0
 
 ## Penafian
 
