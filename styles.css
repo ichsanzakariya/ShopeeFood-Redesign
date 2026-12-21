@@ -157,9 +157,11 @@ ul { padding: 0; list-style: none; }
   border-radius: 12px;
   box-shadow: 0 8px 18px rgba(241, 87, 54, 0.32);
   flex: none;
+  transition: background .2s, transform .2s var(--ease);
 }
+.brand:active .brand-mark { transform: scale(0.94); }
 .brand-mark.small { width: 30px; height: 30px; border-radius: 9px; }
-.brand-light { font-weight: 500; color: var(--muted); }
+.brand:hover .brand-mark { background: var(--orange-deep); }
 .nav-links { display: flex; gap: 6px; }
 .nav-links a {
   padding: 9px 15px;
@@ -1162,7 +1164,6 @@ ul { padding: 0; list-style: none; }
 @media (max-width: 560px) {
   .container { padding: 0 18px; }
   .brand-text { font-size: 15px; }
-  .brand-light { display: none; }
   .hero { padding-top: 26px; }
   .hero h1 { font-size: 36px; }
   .hero h1 .hl { white-space: normal; }

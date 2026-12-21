@@ -310,6 +310,18 @@
     onScroll();
   }
 
+  /* ---------------- Home / brand ---------------- */
+  const brand = $(".brand");
+  if (brand) {
+    brand.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (location.hash) {
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+    });
+  }
+
   /* ---------------- Reveal on scroll ---------------- */
   const reveals = $$(".reveal");
   if ("IntersectionObserver" in window && reveals.length) {
