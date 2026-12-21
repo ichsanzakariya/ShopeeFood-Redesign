@@ -1,4 +1,4 @@
-# ShopeeFood Redesign - Galeri Desain Aplikasi Mobile
+# ShopeeFood Redesign
 
 [![Demo langsung](https://img.shields.io/badge/demo%20langsung-shopeefood--showcase.vercel.app-F15736)](https://shopeefood-showcase.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-ShopeeFood--Redesign-191412?logo=github)](https://github.com/ichsanzakariya/ShopeeFood-Redesign)
@@ -7,7 +7,7 @@ Situs galeri statis untuk desain ulang aplikasi mobile bergaya ShopeeFood dengan
 
 🔗 **Demo langsung:** https://shopeefood-showcase.vercel.app
 
-![Pratinjau Galeri Desain ShopeeFood](og.jpg)
+![Pratinjau ShopeeFood Redesign](og.jpg)
 
 ## Isi proyek
 
