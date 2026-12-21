@@ -1,4 +1,4 @@
-# ShopeeFood Redesign — Galeri UI Mobile
+# ShopeeFood Redesign - Galeri UI Mobile
 
 [![Demo langsung](https://img.shields.io/badge/demo%20langsung-shopeefood--showcase.vercel.app-F15736)](https://shopeefood-showcase.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-ShopeeFood--Redesign-191412?logo=github)](https://github.com/ichsanzakariya/ShopeeFood-Redesign)
@@ -12,7 +12,7 @@ Situs galeri statis untuk desain ulang aplikasi mobile bergaya ShopeeFood dengan
 ## Isi proyek
 
 - **30 layar mobile** dalam **5 alur**, diekspor dari Figma sebagai gambar WebP yang sudah dioptimalkan
-- **Kartu alur** untuk Beranda & Jelajah, Restoran & Menu, Keranjang & Checkout, Pesanan & Dukungan, serta Akun & Notifikasi — masing-masing langsung membuka layar yang sesuai
+- **Kartu alur** untuk Beranda & Jelajah, Restoran & Menu, Keranjang & Checkout, Pesanan & Dukungan, serta Akun & Notifikasi. Masing-masing langsung membuka layar yang sesuai
 - **Galeri dengan filter** yang dikelompokkan berdasarkan alur
 - **Lightbox layar penuh** dengan navigasi keyboard (←/→/Esc) dan geser (swipe)
 - Bagian **bahasa desain**: palet warna, tipografi, dan pola yang bisa dipakai ulang
@@ -43,7 +43,7 @@ og.jpg              Gambar pratinjau sosial 1200×630
 
 ## Menjalankan secara lokal
 
-Situs ini murni statis — buka `index.html` langsung, atau sajikan foldernya:
+Situs ini murni statis; buka `index.html` langsung, atau sajikan foldernya:
 
 ```bash
 npx serve .

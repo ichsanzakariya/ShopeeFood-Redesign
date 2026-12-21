@@ -1,4 +1,4 @@
-/* ShopeeFood UI Showcase — interactions */
+/* ShopeeFood UI Showcase - interactions */
 (function () {
   "use strict";
 
@@ -17,7 +17,7 @@
   const FLOWS = [
     {
       cat: "home", num: "01", title: "Beranda & Jelajah",
-      desc: "Dari halaman utama super-app Shopee sampai pencarian, rak pilihan, dan chip ngidam — seluruh pengalaman menjelajah dalam 14 layar.",
+      desc: "Dari halaman utama super-app Shopee sampai pencarian, rak pilihan, dan chip ngidam. Seluruh pengalaman menjelajah tersaji dalam 14 layar.",
       picks: ["beranda-1", "beranda-2", "cari-makanan", "promo", "semua-kategori"],
       color: "#F15736"
     },
@@ -126,9 +126,9 @@
       const c = catOf(s.cat);
       const tall = s.h / s.w > 2.2;
       return `
-        <button class="screen-card${tall ? " is-tall" : ""}" type="button" data-slug="${s.slug}" style="animation-delay:${Math.min(i * 35, 420)}ms" aria-label="Buka ${escapeHtml(s.title)} — ${escapeHtml(s.sub)}">
+        <button class="screen-card${tall ? " is-tall" : ""}" type="button" data-slug="${s.slug}" style="animation-delay:${Math.min(i * 35, 420)}ms" aria-label="Buka ${escapeHtml(s.title)} - ${escapeHtml(s.sub)}">
           <span class="screen-thumb">
-            <img src="${imgUrl(s.slug)}" alt="${escapeHtml(s.title)} — ${escapeHtml(s.sub)}" loading="${i < 6 ? "eager" : "lazy"}" width="${s.w}" height="${s.h}" />
+            <img src="${imgUrl(s.slug)}" alt="${escapeHtml(s.title)} - ${escapeHtml(s.sub)}" loading="${i < 6 ? "eager" : "lazy"}" width="${s.w}" height="${s.h}" />
             <span class="screen-hover">
               <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14L21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
               Lihat ukuran penuh
@@ -208,7 +208,7 @@
     const s = list[lbIndex];
     const c = catOf(s.cat);
     lbImg.src = imgUrl(s.slug);
-    lbImg.alt = `${s.title} — ${s.sub}`;
+    lbImg.alt = `${s.title} - ${s.sub}`;
     lbImg.width = s.w;
     lbImg.height = s.h;
     lbTitle.textContent = s.title;

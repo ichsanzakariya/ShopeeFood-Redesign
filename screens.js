@@ -31,7 +31,7 @@ window.SCREENS = [
     "title": "Cari makanan",
     "sub": "Pencarian",
     "cat": "home",
-    "desc": "Layar pencarian dengan kolom ajakan dan “Saran pencarian” — hidangan serta restoran yang disarankan lengkap dengan harga dan estimasi waktu antar.",
+    "desc": "Layar pencarian dengan kolom ajakan dan “Saran pencarian”: hidangan serta restoran yang disarankan lengkap dengan harga dan estimasi waktu antar.",
     "w": 780,
     "h": 1690
   },
@@ -49,7 +49,7 @@ window.SCREENS = [
     "title": "Semua kategori",
     "sub": "Semua kategori",
     "cat": "home",
-    "desc": "Halaman kategori berisi “Pilihan di sekitarmu” — hidangan sekitar dengan rating, jarak, waktu antar, dan harga.",
+    "desc": "Halaman kategori berisi “Pilihan di sekitarmu”: hidangan sekitar dengan rating, jarak, waktu antar, dan harga.",
     "w": 780,
     "h": 1690
   },
@@ -94,14 +94,14 @@ window.SCREENS = [
     "title": "Kopi",
     "sub": "Kopi",
     "cat": "home",
-    "desc": "Hasil chip ngidam untuk kopi — Kopi Kenangan seharga Rp20.000 dengan estimasi 18 menit.",
+    "desc": "Hasil chip ngidam untuk kopi: Kopi Kenangan seharga Rp20.000 dengan estimasi 18 menit.",
     "w": 780,
     "h": 1690
   },
   {
     "slug": "sehat",
     "title": "Sehat",
-    "sub": "Sehat — status kosong",
+    "sub": "Sehat - status kosong",
     "cat": "home",
     "desc": "Chip makanan sehat dengan status kosong yang ramah dan pintasan untuk menjelajahi semua kategori.",
     "w": 780,
@@ -110,7 +110,7 @@ window.SCREENS = [
   {
     "slug": "ngemil",
     "title": "Ngemil",
-    "sub": "Camilan — status kosong",
+    "sub": "Camilan - status kosong",
     "cat": "home",
     "desc": "Chip camilan dengan status kosong “Belum ada camilan dalam pilihan ini” dan tombol “Lihat semua kategori”.",
     "w": 780,
@@ -139,7 +139,7 @@ window.SCREENS = [
     "title": "Bakso Pak Kumis",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail bakso — 20 mnt, Rp18.000, dan label gratis ongkir.",
+    "desc": "Detail bakso: 20 mnt, Rp18.000, dan label gratis ongkir.",
     "w": 780,
     "h": 1690
   },
@@ -148,7 +148,7 @@ window.SCREENS = [
     "title": "Mie Gacoan",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail kedai mie — 10 mnt, Rp15.000, dan label gratis ongkir.",
+    "desc": "Detail kedai mie: 10 mnt, Rp15.000, dan label gratis ongkir.",
     "w": 780,
     "h": 1690
   },
@@ -157,7 +157,7 @@ window.SCREENS = [
     "title": "Nasi Goreng Kebon Jambu",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail nasi goreng — rating 4.7, 2.0 km, 20 mnt, dan Rp22.000.",
+    "desc": "Detail nasi goreng: rating 4.7, 2.0 km, 20 mnt, dan Rp22.000.",
     "w": 780,
     "h": 1690
   },
@@ -166,7 +166,7 @@ window.SCREENS = [
     "title": "Sate Ayam Madura",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail sate ayam — rating 4.9, 3.1 km, 25 mnt, dan Rp25.000.",
+    "desc": "Detail sate ayam: rating 4.9, 3.1 km, 25 mnt, dan Rp25.000.",
     "w": 780,
     "h": 1690
   },
@@ -175,7 +175,7 @@ window.SCREENS = [
     "title": "Kopi Kenangan",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail kedai kopi dengan foto es kopi — 18 mnt, Rp20.000, dan gratis ongkir.",
+    "desc": "Detail kedai kopi dengan foto es kopi: 18 mnt, Rp20.000, dan gratis ongkir.",
     "w": 780,
     "h": 1690
   },
@@ -193,7 +193,7 @@ window.SCREENS = [
     "title": "Alamat pengantaran",
     "sub": "Alamat pengantaran",
     "cat": "cart",
-    "desc": "Layar alamat pengantaran — alamat saat ini di Margonda, Depok dengan estimasi 20–25 mnt dan tombol “Gunakan alamat ini”.",
+    "desc": "Layar alamat pengantaran: alamat saat ini di Margonda, Depok dengan estimasi 20-25 mnt dan tombol “Gunakan alamat ini”.",
     "w": 780,
     "h": 1690
   },
@@ -209,7 +209,7 @@ window.SCREENS = [
   {
     "slug": "rincian-pesanan",
     "title": "Rincian Pesanan",
-    "sub": "Rincian pesanan — halaman panjang",
+    "sub": "Rincian pesanan - halaman panjang",
     "cat": "orders",
     "desc": "Struk pesanan lengkap: langkah progres pengantaran, kontak kurir, daftar item, dan rincian harga. Diekspor sebagai halaman panjang 809 × 2626.",
     "w": 809,
@@ -217,7 +217,7 @@ window.SCREENS = [
   },
   {
     "slug": "pesanan-saya-riwayat",
-    "title": "Pesanan Saya — Riwayat",
+    "title": "Pesanan Saya - Riwayat",
     "sub": "Riwayat pesanan",
     "cat": "orders",
     "desc": "Riwayat pesanan dengan filter “Semua status”, kartu pesanan selesai, ajakan memberi nilai, dan aksi “Pesan Lagi”.",
@@ -247,7 +247,7 @@ window.SCREENS = [
     "title": "Isi Chat Resto",
     "sub": "Chat restoran",
     "cat": "orders",
-    "desc": "Percakapan dengan Mie Gacoan — Rawarawa, dengan ringkasan pesanan tersemat di header dan kolom pesan lengkap.",
+    "desc": "Percakapan dengan Mie Gacoan - Rawarawa, dengan ringkasan pesanan tersemat di header dan kolom pesan lengkap.",
     "w": 792,
     "h": 1695
   },
