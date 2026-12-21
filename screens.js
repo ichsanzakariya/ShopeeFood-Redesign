@@ -4,7 +4,7 @@ window.SCREENS = [
     "title": "Beranda 1",
     "sub": "Beranda utama",
     "cat": "home",
-    "desc": "Beranda utama ShopeeFood: header lokasi, bilah pencarian, pintasan layanan (Pulsa & Tagihan, Shopee Food, Shopee Pay, Intl. Mart, Lainnya), restoran sekitar, dan rekomendasi personal “Untukmu”.",
+    "desc": "Beranda utama ShopeeFood: lokasi di bagian atas, kolom pencarian, ikon layanan (Pulsa & Tagihan, Shopee Food, Shopee Pay, Intl. Mart, Lainnya), restoran di sekitar, dan rekomendasi khusus “Untukmu”.",
     "w": 784,
     "h": 1698
   },
@@ -13,16 +13,16 @@ window.SCREENS = [
     "title": "Beranda 2",
     "sub": "Beranda dengan kategori cepat",
     "cat": "home",
-    "desc": "Tampilan beranda alternatif dengan chip “Lagi pengen apa?” (Pedas, Berat, Ngemil, Sehat, Kopi), banner promo, rak pengantaran 20 menit, dan daftar paling sering dipesan.",
+    "desc": "Tampilan beranda alternatif dengan tombol pilihan selera “Lagi pengen apa?” (Pedas, Berat, Ngemil, Sehat, Kopi), banner promo, pilihan pengantaran 20 menit, dan daftar paling sering dipesan.",
     "w": 780,
     "h": 1690
   },
   {
     "slug": "beranda-shopee",
     "title": "Beranda Shopee",
-    "sub": "Titik masuk dari aplikasi Shopee",
+    "sub": "Akses dari aplikasi Shopee",
     "cat": "home",
-    "desc": "Beranda utama Shopee yang menunjukkan posisi ShopeeFood di dalam super-app: dompet voucher, baris pintasan makanan, dan feed produk “Untukmu”.",
+    "desc": "Beranda utama Shopee yang menunjukkan posisi ShopeeFood di dalam aplikasi Shopee: dompet voucher, deretan ikon makanan, dan daftar produk “Untukmu”.",
     "w": 784,
     "h": 1698
   },
@@ -31,7 +31,7 @@ window.SCREENS = [
     "title": "Cari makanan",
     "sub": "Pencarian",
     "cat": "home",
-    "desc": "Layar pencarian dengan kolom ajakan dan “Saran pencarian”: hidangan serta restoran yang disarankan lengkap dengan harga dan estimasi waktu antar.",
+    "desc": "Layar pencarian dengan kolom pencarian dan bagian “Saran pencarian”: hidangan serta restoran yang disarankan lengkap dengan harga dan perkiraan waktu pengantaran.",
     "w": 780,
     "h": 1690
   },
@@ -40,7 +40,7 @@ window.SCREENS = [
     "title": "Pencarian aktif",
     "sub": "Pencarian aktif",
     "cat": "home",
-    "desc": "Pencarian saat aktif: kueri terakhir dan pencarian populer yang mencampur hasil produk dan makanan seperti Kaos Oversized, Mie Gacoan, Tas Selempang, dan Sneakers Putih.",
+    "desc": "Pencarian yang sedang aktif: riwayat pencarian terakhir dan pencarian populer yang menampilkan campuran produk dan makanan seperti Kaos Oversized, Mie Gacoan, Tas Selempang, dan Sneakers Putih.",
     "w": 784,
     "h": 1698
   },
@@ -49,7 +49,7 @@ window.SCREENS = [
     "title": "Semua kategori",
     "sub": "Semua kategori",
     "cat": "home",
-    "desc": "Halaman kategori berisi “Pilihan di sekitarmu”: hidangan sekitar dengan rating, jarak, waktu antar, dan harga.",
+    "desc": "Halaman kategori berisi “Pilihan di sekitarmu”: hidangan di sekitar dengan rating, jarak, perkiraan waktu pengantaran, dan harga.",
     "w": 780,
     "h": 1690
   },
@@ -58,7 +58,7 @@ window.SCREENS = [
     "title": "Paling cepat",
     "sub": "Pengantaran tercepat",
     "cat": "home",
-    "desc": "Daftar pilihan yang diurutkan berdasarkan waktu antar tercepat: Mie Gacoan 10 mnt, Kopi Kenangan 18 mnt, dan Bakso Pak Kumis 20 mnt.",
+    "desc": "Daftar pilihan yang diurutkan dari waktu pengantaran tercepat: Mie Gacoan 10 menit, Kopi Kenangan 18 menit, dan Bakso Pak Kumis 20 menit.",
     "w": 780,
     "h": 1690
   },
@@ -85,7 +85,7 @@ window.SCREENS = [
     "title": "Pedas",
     "sub": "Pedas",
     "cat": "home",
-    "desc": "Hasil chip ngidam untuk makanan pedas di sekitar Margonda, Depok.",
+    "desc": "Hasil pilihan selera untuk makanan pedas di sekitar Margonda, Depok.",
     "w": 780,
     "h": 1690
   },
@@ -94,25 +94,25 @@ window.SCREENS = [
     "title": "Kopi",
     "sub": "Kopi",
     "cat": "home",
-    "desc": "Hasil chip ngidam untuk kopi: Kopi Kenangan seharga Rp20.000 dengan estimasi 18 menit.",
+    "desc": "Hasil pilihan selera untuk kopi: Kopi Kenangan seharga Rp20.000 dengan perkiraan waktu pengantaran 18 menit.",
     "w": 780,
     "h": 1690
   },
   {
     "slug": "sehat",
     "title": "Sehat",
-    "sub": "Sehat - status kosong",
+    "sub": "Sehat - belum ada pilihan",
     "cat": "home",
-    "desc": "Chip makanan sehat dengan status kosong yang ramah dan pintasan untuk menjelajahi semua kategori.",
+    "desc": "Pilihan makanan sehat yang sedang kosong, dengan pesan yang ramah dan tautan untuk melihat semua kategori.",
     "w": 780,
     "h": 1690
   },
   {
     "slug": "ngemil",
     "title": "Ngemil",
-    "sub": "Camilan - status kosong",
+    "sub": "Camilan - belum ada pilihan",
     "cat": "home",
-    "desc": "Chip camilan dengan status kosong “Belum ada camilan dalam pilihan ini” dan tombol “Lihat semua kategori”.",
+    "desc": "Pilihan camilan yang sedang kosong dengan pesan “Belum ada camilan dalam pilihan ini” dan tombol “Lihat semua kategori”.",
     "w": 780,
     "h": 1690
   },
@@ -121,7 +121,7 @@ window.SCREENS = [
     "title": "Berat",
     "sub": "Menu berat",
     "cat": "home",
-    "desc": "Chip menu berat yang menampilkan hidangan mengenyangkan di sekitar kamu lengkap dengan rating, jarak, waktu antar, dan harga.",
+    "desc": "Pilihan menu berat yang menampilkan hidangan mengenyangkan di sekitar lengkap dengan rating, jarak, waktu pengantaran, dan harga.",
     "w": 780,
     "h": 1690
   },
@@ -130,7 +130,7 @@ window.SCREENS = [
     "title": "Ayam Geprek Hilal Gacor",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail menu restoran ayam geprek: foto hidangan, rating 4.5, 3.8 km, 28 mnt, dan Rp27.500 dengan tombol “Kembali ke daftar”.",
+    "desc": "Halaman restoran ayam geprek: foto hidangan, rating 4.5, jarak 3.8 km, estimasi 28 menit, dan harga Rp27.500 dengan tombol “Kembali ke daftar”.",
     "w": 780,
     "h": 1690
   },
@@ -139,7 +139,7 @@ window.SCREENS = [
     "title": "Bakso Pak Kumis",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail bakso: 20 mnt, Rp18.000, dan label gratis ongkir.",
+    "desc": "Detail Bakso Pak Kumis: estimasi 20 menit, harga Rp18.000, dan label gratis ongkir.",
     "w": 780,
     "h": 1690
   },
@@ -148,7 +148,7 @@ window.SCREENS = [
     "title": "Mie Gacoan",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail kedai mie: 10 mnt, Rp15.000, dan label gratis ongkir.",
+    "desc": "Detail kedai Mie Gacoan: estimasi 10 menit, harga Rp15.000, dan label gratis ongkir.",
     "w": 780,
     "h": 1690
   },
@@ -157,7 +157,7 @@ window.SCREENS = [
     "title": "Nasi Goreng Kebon Jambu",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail nasi goreng: rating 4.7, 2.0 km, 20 mnt, dan Rp22.000.",
+    "desc": "Detail Nasi Goreng Kebon Jambu: rating 4.7, jarak 2.0 km, estimasi 20 menit, dan harga Rp22.000.",
     "w": 780,
     "h": 1690
   },
@@ -166,7 +166,7 @@ window.SCREENS = [
     "title": "Sate Ayam Madura",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail sate ayam: rating 4.9, 3.1 km, 25 mnt, dan Rp25.000.",
+    "desc": "Detail Sate Ayam Madura: rating 4.9, jarak 3.1 km, estimasi 25 menit, dan harga Rp25.000.",
     "w": 780,
     "h": 1690
   },
@@ -175,7 +175,7 @@ window.SCREENS = [
     "title": "Kopi Kenangan",
     "sub": "Detail restoran",
     "cat": "restaurant",
-    "desc": "Detail kedai kopi dengan foto es kopi: 18 mnt, Rp20.000, dan gratis ongkir.",
+    "desc": "Detail kedai Kopi Kenangan dengan foto es kopi: estimasi 18 menit, harga Rp20.000, dan gratis ongkir.",
     "w": 780,
     "h": 1690
   },
@@ -193,7 +193,7 @@ window.SCREENS = [
     "title": "Alamat pengantaran",
     "sub": "Alamat pengantaran",
     "cat": "cart",
-    "desc": "Layar alamat pengantaran: alamat saat ini di Margonda, Depok dengan estimasi 20-25 mnt dan tombol “Gunakan alamat ini”.",
+    "desc": "Layar alamat pengantaran: alamat saat ini di Margonda, Depok dengan perkiraan waktu pengantaran 20-25 menit dan tombol “Gunakan alamat ini”.",
     "w": 780,
     "h": 1690
   },
@@ -202,16 +202,16 @@ window.SCREENS = [
     "title": "Alasan Pengembalian",
     "sub": "Alasan pengembalian",
     "cat": "orders",
-    "desc": "Pemilih alasan untuk pengembalian dana dan barang: pesanan salah atau tidak lengkap, item kurang, pengantaran terlambat, dan kualitas buruk.",
+    "desc": "Pilihan alasan untuk pengembalian dana dan barang: pesanan salah atau tidak lengkap, barang kurang, pengantaran terlambat, dan kualitas buruk.",
     "w": 785,
     "h": 1695
   },
   {
     "slug": "rincian-pesanan",
     "title": "Rincian Pesanan",
-    "sub": "Rincian pesanan - halaman panjang",
+    "sub": "Rincian pesanan lengkap",
     "cat": "orders",
-    "desc": "Struk pesanan lengkap: langkah progres pengantaran, kontak kurir, daftar item, dan rincian harga. Diekspor sebagai halaman panjang 809 × 2626.",
+    "desc": "Rincian pesanan lengkap: tahapan proses pengantaran, kontak kurir, daftar barang, dan rincian harga. Halaman ini panjang sehingga perlu digulir ke bawah.",
     "w": 809,
     "h": 2626
   },
@@ -220,7 +220,7 @@ window.SCREENS = [
     "title": "Pesanan Saya - Riwayat",
     "sub": "Riwayat pesanan",
     "cat": "orders",
-    "desc": "Riwayat pesanan dengan filter “Semua status”, kartu pesanan selesai, ajakan memberi nilai, dan aksi “Pesan Lagi”.",
+    "desc": "Riwayat pesanan dengan penyaring “Semua status”, kartu pesanan selesai, ajakan memberi penilaian, dan tombol “Pesan Lagi”.",
     "w": 784,
     "h": 1706
   },
@@ -229,7 +229,7 @@ window.SCREENS = [
     "title": "Pesanan Saya",
     "sub": "Tab Pesanan",
     "cat": "orders",
-    "desc": "Tab Pesanan dengan pengalih ShopeeFood Deals, filter status pesanan, pesanan selesai, dan navigasi bawah yang selalu tampil.",
+    "desc": "Tab Pesanan dengan pilihan ShopeeFood Deals, penyaring status pesanan, pesanan selesai, dan menu bawah yang selalu tampil.",
     "w": 783,
     "h": 1690
   },
@@ -238,7 +238,7 @@ window.SCREENS = [
     "title": "Chat Resto",
     "sub": "Pelacakan pesanan & chat",
     "cat": "orders",
-    "desc": "Tampilan pengantaran langsung di dalam “Rincian Pesanan”: kartu kurir, progres pengantaran, balasan cepat, dan gelembung chat dengan kurir.",
+    "desc": "Tampilan pelacakan pengantaran di dalam “Rincian Pesanan”: kartu kurir, tahapan pengantaran, balasan cepat, dan balon chat dengan kurir.",
     "w": 835,
     "h": 1695
   },
@@ -247,7 +247,7 @@ window.SCREENS = [
     "title": "Isi Chat Resto",
     "sub": "Chat restoran",
     "cat": "orders",
-    "desc": "Percakapan dengan Mie Gacoan - Rawarawa, dengan ringkasan pesanan tersemat di header dan kolom pesan lengkap.",
+    "desc": "Percakapan dengan Mie Gacoan - Rawarawa, dengan ringkasan pesanan di bagian atas dan kolom ketik pesan yang lengkap.",
     "w": 792,
     "h": 1695
   },
@@ -256,7 +256,7 @@ window.SCREENS = [
     "title": "Saya",
     "sub": "Menu akun",
     "cat": "account",
-    "desc": "Pusat akun ShopeeFood: pintasan ke Pesanan Saya, Promo, dan Alamat dengan navigasi bawah.",
+    "desc": "Halaman akun ShopeeFood: jalan pintas ke Pesanan Saya, Promo, dan Alamat, lengkap dengan menu bawah.",
     "w": 780,
     "h": 1690
   },
@@ -265,7 +265,7 @@ window.SCREENS = [
     "title": "Notifikasi",
     "sub": "Notifikasi",
     "cat": "account",
-    "desc": "Pusat notifikasi yang dikelompokkan menjadi Terbaru, Pilihan minggu ini, dan Riwayat pesanan.",
+    "desc": "Halaman notifikasi yang dikelompokkan menjadi Terbaru, Pilihan minggu ini, dan Riwayat pesanan.",
     "w": 780,
     "h": 1690
   }

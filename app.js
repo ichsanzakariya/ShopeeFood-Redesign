@@ -9,7 +9,7 @@
     all: { label: "Semua layar", color: "#F15736" },
     home: { label: "Beranda & Jelajah", color: "#F15736" },
     restaurant: { label: "Restoran & Menu", color: "#FF8A3D" },
-    cart: { label: "Keranjang & Checkout", color: "#E7A21C" },
+    cart: { label: "Keranjang & Alamat", color: "#E7A21C" },
     orders: { label: "Pesanan & Dukungan", color: "#2FA36B" },
     account: { label: "Akun", color: "#5B6CFF" }
   };
@@ -17,31 +17,31 @@
   const FLOWS = [
     {
       cat: "home", num: "01", title: "Beranda & Jelajah",
-      desc: "Dari halaman utama super-app Shopee sampai pencarian, rak pilihan, dan chip ngidam. Seluruh pengalaman menjelajah tersaji dalam 14 layar.",
+      desc: "Dari halaman utama aplikasi Shopee sampai pencarian, deretan pilihan, dan tombol pilihan selera. Semua pengalaman menjelajah tersedia dalam 14 layar.",
       picks: ["beranda-1", "beranda-2", "cari-makanan", "promo", "semua-kategori"],
       color: "#F15736"
     },
     {
       cat: "restaurant", num: "02", title: "Restoran & Menu",
-      desc: "Enam halaman detail restoran dengan foto hidangan, rating, estimasi waktu, harga, dan label gratis ongkir.",
+      desc: "Enam halaman detail restoran dengan foto hidangan, rating, perkiraan waktu pengantaran, harga, dan label gratis ongkir.",
       picks: ["ayam-geprek-hilal-gacor", "mie-gacoan", "sate-ayam-madura", "kopi-kenangan"],
       color: "#FF8A3D"
     },
     {
-      cat: "cart", num: "03", title: "Keranjang & Checkout",
+      cat: "cart", num: "03", title: "Keranjang & Alamat",
       desc: "Ringkasan keranjang dan konfirmasi alamat pengantaran sebelum pesanan dibuat.",
       picks: ["keranjang", "alamat-pengantaran"],
       color: "#E7A21C"
     },
     {
       cat: "orders", num: "04", title: "Pesanan, Pelacakan & Bantuan",
-      desc: "Pengantaran aktif, chat kurir dan restoran, alasan pengembalian, serta riwayat pesanan lengkap.",
+      desc: "Pelacakan pesanan yang sedang berjalan, chat dengan kurir dan restoran, alasan pengembalian dana, serta riwayat pesanan lengkap.",
       picks: ["rincian-pesanan", "chat-resto", "isi-chat-resto", "pesanan-saya", "alasan-pengembalian"],
       color: "#2FA36B"
     },
     {
       cat: "account", num: "05", title: "Akun & Notifikasi",
-      desc: "Pusat akun dan notifikasi terkelompok dengan navigasi bawah yang selalu tampil.",
+      desc: "Halaman akun dan notifikasi yang dikelompokkan rapi, dengan menu bawah yang selalu tampil.",
       picks: ["saya", "notifikasi"],
       color: "#5B6CFF"
     }
@@ -366,9 +366,9 @@
           document.execCommand("copy");
           ta.remove();
         }
-        showToast("Tautan disalin ke clipboard");
+        showToast("Tautan berhasil disalin");
       } catch (err) {
-        showToast("Salin URL halaman ini dari bilah alamat");
+        showToast("Salin tautan halaman ini dari bilah alamat");
       }
     });
   }

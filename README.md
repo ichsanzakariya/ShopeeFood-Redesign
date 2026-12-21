@@ -1,4 +1,4 @@
-# ShopeeFood Redesign - Galeri UI Mobile
+# ShopeeFood Redesign - Galeri Desain Aplikasi Mobile
 
 [![Demo langsung](https://img.shields.io/badge/demo%20langsung-shopeefood--showcase.vercel.app-F15736)](https://shopeefood-showcase.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-ShopeeFood--Redesign-191412?logo=github)](https://github.com/ichsanzakariya/ShopeeFood-Redesign)
@@ -7,16 +7,16 @@ Situs galeri statis untuk desain ulang aplikasi mobile bergaya ShopeeFood dengan
 
 🔗 **Demo langsung:** https://shopeefood-showcase.vercel.app
 
-![Pratinjau Galeri UI ShopeeFood](og.jpg)
+![Pratinjau Galeri Desain ShopeeFood](og.jpg)
 
 ## Isi proyek
 
 - **30 layar mobile** dalam **5 alur**, diekspor dari Figma sebagai gambar WebP yang sudah dioptimalkan
-- **Kartu alur** untuk Beranda & Jelajah, Restoran & Menu, Keranjang & Checkout, Pesanan & Dukungan, serta Akun & Notifikasi. Masing-masing langsung membuka layar yang sesuai
-- **Galeri dengan filter** yang dikelompokkan berdasarkan alur
-- **Lightbox layar penuh** dengan navigasi keyboard (←/→/Esc) dan geser (swipe)
-- Bagian **bahasa desain**: palet warna, tipografi, dan pola yang bisa dipakai ulang
-- **Tombol bagikan** dengan salin-ke-clipboard, gambar pratinjau Open Graph / Twitter, dan favicon
+- **Kartu alur** untuk Beranda & Jelajah, Restoran & Menu, Keranjang & Alamat, Pesanan & Dukungan, serta Akun & Notifikasi. Masing-masing langsung membuka layar yang sesuai
+- **Galeri dengan penyaring** yang dikelompokkan berdasarkan alur
+- **Pratinjau layar penuh** dengan tombol panah keyboard (←/→/Esc) dan geser (swipe)
+- Bagian **gaya desain**: warna utama, huruf, dan pola yang bisa dipakai ulang
+- **Tombol bagikan** untuk menyalin tautan, gambar pratinjau Open Graph / Twitter, dan favicon
 - Sepenuhnya responsif, tanpa langkah build, tanpa pelacakan, tanpa dependensi JS eksternal
 
 ## Alur
@@ -25,7 +25,7 @@ Situs galeri statis untuk desain ulang aplikasi mobile bergaya ShopeeFood dengan
 |---|------|-------|
 | 01 | Beranda & Jelajah | 14 |
 | 02 | Restoran & Menu | 6 |
-| 03 | Keranjang & Checkout | 2 |
+| 03 | Keranjang & Alamat | 2 |
 | 04 | Pesanan, Pelacakan & Bantuan | 6 |
 | 05 | Akun & Notifikasi | 2 |
 
@@ -65,4 +65,4 @@ File Figma asli: https://www.figma.com/design/D58gpkEeh7KeuXsv95I9D5/TIM-HILAL?n
 
 ## Penafian
 
-Studi konsep UI/UX independen. ShopeeFood dan Shopee adalah merek dagang milik pemiliknya masing-masing; galeri ini tidak berafiliasi dengan maupun didukung oleh mereka.
+Proyek konsep desain aplikasi independen. ShopeeFood dan Shopee adalah merek dagang milik pemiliknya masing-masing; galeri ini tidak berafiliasi dengan maupun didukung oleh mereka.
