@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopeeFood — Mobile UI Showcase · 30 Screens</title>
+  <meta name="description" content="A clickable showcase of a 30-screen ShopeeFood-style food delivery mobile UI: home, search, restaurant menus, cart, order tracking, chat and account flows." />
+  <meta name="theme-color" content="#F15736" />
+  <link rel="canonical" href="https://shopeefood-showcase.vercel.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shopeefood-showcase.vercel.app/" />
+  <meta property="og:title" content="ShopeeFood — Mobile UI Showcase · 30 Screens" />
+  <meta property="og:description" content="Explore a 30-screen ShopeeFood-style food delivery UI: home, search, restaurant menus, cart, order tracking, chat and account flows." />
+  <meta property="og:image" content="https://shopeefood-showcase.vercel.app/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ShopeeFood — Mobile UI Showcase · 30 Screens" />
+  <meta name="twitter:description" content="A 30-screen ShopeeFood-style mobile UI — browse every flow in one clickable gallery." />
+  <meta name="twitter:image" content="https://shopeefood-showcase.vercel.app/og.jpg" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#screens">Skip to screens</a>
+
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="ShopeeFood showcase home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16"/><path d="M5.5 10a6.5 6.5 0 0 0 13 0"/><path d="M9 6.5c0-1 .8-1.4.8-2.5M13.2 6.5c0-1 .8-1.4.8-2.5"/><path d="M3.5 18.5h17"/></svg>
+        </span>
+        <span class="brand-text">ShopeeFood <span class="brand-light">UI Showcase</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#flows">Flows</a>
+        <a href="#screens">Screens</a>
+        <a href="#design">Design</a>
+      </nav>
+      <a class="btn btn-ghost btn-sm" href="https://www.figma.com/design/tinasPZQOAZGjm2rfiYyJd/Untitled" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2H8.5a3.5 3.5 0 0 0 0 7H12V2Zm0 0h3.5a3.5 3.5 0 1 1 0 7H12V2ZM12 11.5H8.5a3.5 3.5 0 1 0 0 7H12v-7Zm0 0h3.5a3.5 3.5 0 1 1-3.5 3.5v-3.5ZM12 18.5H8.5A3.5 3.5 0 1 0 12 22v-3.5Z"/></svg>
+        Figma source
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="pulse" aria-hidden="true"></span> Mobile UI Kit · 30 screens · 5 flows</span>
+          <h1>Good food,<br /><span class="hl">one tap away.</span></h1>
+          <p class="lede">
+            A ShopeeFood-style mobile redesign for ordering food around Margonda, Depok — from
+            craving a spicy meal to tracking the courier at your door. Every screen is here,
+            one tap away.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#screens">
+              Browse all 30 screens
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-soft" href="#flows">See the flows</a>
+          </div>
+          <dl class="stats">
+            <div><dt>30</dt><dd>Screens</dd></div>
+            <div><dt>5</dt><dd>User flows</dd></div>
+            <div><dt>6</dt><dd>Restaurants</dd></div>
+            <div><dt>100%</dt><dd>Static &amp; fast</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-label="Preview of three app screens">
+          <figure class="hero-phone phone-left">
+            <img src="assets/screens/mie-gacoan.webp" width="780" height="1690" alt="Mie Gacoan restaurant detail screen" />
+          </figure>
+          <figure class="hero-phone phone-center">
+            <img src="assets/screens/beranda-1.webp" width="784" height="1698" alt="ShopeeFood home screen" fetchpriority="high" />
+          </figure>
+          <figure class="hero-phone phone-right">
+            <img src="assets/screens/keranjang.webp" width="780" height="1690" alt="Cart screen" />
+          </figure>
+          <span class="float-tag tag-a">Beranda</span>
+          <span class="float-tag tag-b">Detail resto</span>
+          <span class="float-tag tag-c">Keranjang</span>
+        </div>
+      </div>
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track" id="tickerTrack"></div>
+      </div>
+    </section>
+
+    <!-- FLOWS -->
+    <section class="section flows" id="flows">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">The user journey</span>
+          <h2>Five connected flows</h2>
+          <p>Follow the order from first craving to doorstep — each flow opens straight into the matching screens.</p>
+        </div>
+        <div class="flow-grid" id="flowGrid"></div>
+      </div>
+    </section>
+
+    <!-- SCREENS -->
+    <section class="section gallery" id="screens">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Screen library</span>
+          <h2>All 30 screens</h2>
+          <p>Tap any screen to view it full size. Use the arrow keys to move through the gallery.</p>
+        </div>
+        <div class="filters reveal" id="filters" role="tablist" aria-label="Filter screens by flow"></div>
+        <div class="screen-grid" id="screenGrid" aria-live="polite"></div>
+        <p class="empty-note" id="emptyNote" hidden>No screens in this flow yet.</p>
+      </div>
+    </section>
+
+    <!-- DESIGN LANGUAGE -->
+    <section class="section design" id="design">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Design language</span>
+          <h2>Warm, bold &amp; appetising</h2>
+          <p>A bright orange header anchors the experience while soft grey canvas and white cards let the food photography do the talking.</p>
+        </div>
+        <div class="bento">
+          <article class="bento-card palette reveal">
+            <h3>Colour palette</h3>
+            <div class="swatches">
+              <div class="swatch"><span style="background:#F15736"></span><b>Shopee Orange</b><code>#F15736</code></div>
+              <div class="swatch"><span style="background:#FFE9DF"></span><b>Peach Tint</b><code>#FFE9DF</code></div>
+              <div class="swatch"><span style="background:#F8F8F8"></span><b>Canvas</b><code>#F8F8F8</code></div>
+              <div class="swatch"><span style="background:#191412"></span><b>Ink</b><code>#191412</code></div>
+              <div class="swatch"><span style="background:#1FA45B"></span><b>Free Delivery</b><code>#1FA45B</code></div>
+            </div>
+          </article>
+          <article class="bento-card type reveal">
+            <h3>Typography &amp; hierarchy</h3>
+            <p class="type-sample"><span>Rp27.500</span></p>
+            <p>Big, confident prices over compact restaurant meta — ratings, distance and delivery time sit on one quiet line beneath the dish name.</p>
+          </article>
+          <article class="bento-card comps reveal">
+            <h3>Reusable patterns</h3>
+            <ul class="chips-list">
+              <li>Orange app bar with location</li>
+              <li>Craving chips</li>
+              <li>Restaurant cards</li>
+              <li>Cart summary</li>
+              <li>Order stepper</li>
+              <li>Chat bubbles</li>
+              <li>Bottom navigation</li>
+              <li>Empty states</li>
+            </ul>
+          </article>
+          <article class="bento-card included reveal">
+            <h3>What’s inside this page</h3>
+            <ul class="check-list">
+              <li>All 30 screens exported from Figma as crisp WebP</li>
+              <li>Filterable gallery grouped by user flow</li>
+              <li>Full-screen lightbox with keyboard &amp; swipe navigation</li>
+              <li>No build tools, no tracking — a single static page</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div class="cta-globe" aria-hidden="true"></div>
+          <span class="kicker kicker-light">Share it</span>
+          <h2>Like what you see?</h2>
+          <p>Copy the link and share this showcase, or jump into the original Figma file to inspect the layers.</p>
+          <div class="cta-actions">
+            <button class="btn btn-white" id="shareBtn" type="button">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+              Copy page link
+            </button>
+            <a class="btn btn-orange-outline" href="https://www.figma.com/design/tinasPZQOAZGjm2rfiYyJd/Untitled" target="_blank" rel="noopener">Open Figma file</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16"/><path d="M5.5 10a6.5 6.5 0 0 0 13 0"/><path d="M9 6.5c0-1 .8-1.4.8-2.5M13.2 6.5c0-1 .8-1.4.8-2.5"/><path d="M3.5 18.5h17"/></svg>
+        </span>
+        <span>ShopeeFood UI Showcase</span>
+      </div>
+      <p class="disclaimer">Independent UI/UX concept study. ShopeeFood and Shopee are trademarks of their respective owners; this showcase is not affiliated with or endorsed by them.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+    <div class="lb-backdrop" data-close></div>
+    <div class="lb-shell">
+      <header class="lb-head">
+        <div class="lb-meta">
+          <span class="lb-count" id="lbCount">01 / 30</span>
+          <div>
+            <h3 id="lbTitle">Beranda 1</h3>
+            <p id="lbSub">Food home</p>
+          </div>
+        </div>
+        <button class="lb-close" type="button" id="lbClose" aria-label="Close preview">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </header>
+      <div class="lb-stage">
+        <button class="lb-nav lb-prev" type="button" id="lbPrev" aria-label="Previous screen">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="lb-scroll" id="lbScroll">
+          <img id="lbImg" src="" alt="" />
+        </div>
+        <button class="lb-nav lb-next" type="button" id="lbNext" aria-label="Next screen">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+      <footer class="lb-foot">
+        <span class="tag" id="lbTag">Home &amp; Discovery</span>
+        <p id="lbDesc"></p>
+      </footer>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="screens.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
