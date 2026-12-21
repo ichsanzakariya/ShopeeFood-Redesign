@@ -1,49 +1,49 @@
-# ShopeeFood Redesign — Mobile UI Showcase
+# ShopeeFood Redesign — Galeri UI Mobile
 
-[![Live demo](https://img.shields.io/badge/live%20demo-shopeefood--showcase.vercel.app-F15736)](https://shopeefood-showcase.vercel.app)
+[![Demo langsung](https://img.shields.io/badge/demo%20langsung-shopeefood--showcase.vercel.app-F15736)](https://shopeefood-showcase.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-ShopeeFood--Redesign-191412?logo=github)](https://github.com/ichsanzakariya/ShopeeFood-Redesign)
 
-A static showcase website for a 30-screen ShopeeFood-style mobile redesign, exported from Figma and built as a fast, dependency-free site.
+Situs galeri statis untuk desain ulang aplikasi mobile bergaya ShopeeFood dengan 30 layar, diekspor dari Figma dan dibangun sebagai situs yang cepat tanpa dependensi.
 
-🔗 **Live demo:** https://shopeefood-showcase.vercel.app
+🔗 **Demo langsung:** https://shopeefood-showcase.vercel.app
 
-![ShopeeFood UI Showcase preview](og.jpg)
+![Pratinjau Galeri UI ShopeeFood](og.jpg)
 
-## What's inside
+## Isi proyek
 
-- **30 mobile screens** across **5 flows**, exported from Figma as optimised WebP images
-- **Flow cards** for Home & Discovery, Restaurants & Menu, Cart & Checkout, Orders & Support, and Account — each jumps straight into the matching screens
-- **Filterable gallery** grouped by flow
-- **Full-screen lightbox** with keyboard (←/→/Esc) and swipe navigation
-- **Design language** section: palette, typography, reusable patterns
-- **Share button** with copy-to-clipboard, Open Graph / Twitter preview image, favicon
-- Fully responsive, no build step, no tracking, no external JS dependencies
+- **30 layar mobile** dalam **5 alur**, diekspor dari Figma sebagai gambar WebP yang sudah dioptimalkan
+- **Kartu alur** untuk Beranda & Jelajah, Restoran & Menu, Keranjang & Checkout, Pesanan & Dukungan, serta Akun & Notifikasi — masing-masing langsung membuka layar yang sesuai
+- **Galeri dengan filter** yang dikelompokkan berdasarkan alur
+- **Lightbox layar penuh** dengan navigasi keyboard (←/→/Esc) dan geser (swipe)
+- Bagian **bahasa desain**: palet warna, tipografi, dan pola yang bisa dipakai ulang
+- **Tombol bagikan** dengan salin-ke-clipboard, gambar pratinjau Open Graph / Twitter, dan favicon
+- Sepenuhnya responsif, tanpa langkah build, tanpa pelacakan, tanpa dependensi JS eksternal
 
-## The flows
+## Alur
 
-| # | Flow | Screens |
-|---|------|---------|
-| 01 | Home & Discovery | 14 |
-| 02 | Restaurants & Menu | 6 |
-| 03 | Cart & Checkout | 2 |
-| 04 | Orders, Tracking & Support | 6 |
-| 05 | Account & Notifications | 2 |
+| # | Alur | Layar |
+|---|------|-------|
+| 01 | Beranda & Jelajah | 14 |
+| 02 | Restoran & Menu | 6 |
+| 03 | Keranjang & Checkout | 2 |
+| 04 | Pesanan, Pelacakan & Bantuan | 6 |
+| 05 | Akun & Notifikasi | 2 |
 
-## Project structure
+## Struktur proyek
 
 ```
-index.html          Markup and sections
-styles.css          Design tokens, layout, animations, responsive rules
-app.js              Filters, lightbox, reveal animations, share button
-screens.js          Screen metadata (title, description, category, dimensions)
-assets/screens/     The 30 exported WebP screens
-favicon.svg         App icon
-og.jpg              1200×630 social preview image
+index.html          Markup dan bagian-bagian halaman
+styles.css          Token desain, tata letak, animasi, aturan responsif
+app.js              Filter, lightbox, animasi reveal, tombol bagikan
+screens.js          Metadata layar (judul, deskripsi, kategori, dimensi)
+assets/screens/     30 layar WebP hasil ekspor
+favicon.svg         Ikon aplikasi
+og.jpg              Gambar pratinjau sosial 1200×630
 ```
 
-## Run locally
+## Menjalankan secara lokal
 
-It is a pure static site — open `index.html` directly, or serve the folder:
+Situs ini murni statis — buka `index.html` langsung, atau sajikan foldernya:
 
 ```bash
 npx serve .
@@ -51,18 +51,18 @@ npx serve .
 
 ## Deploy
 
-Pushes to the `main` branch auto-deploy to Vercel via the linked GitHub integration.
+Setiap push ke branch `main` otomatis di-deploy ke Vercel melalui integrasi GitHub.
 
-Manual deploy:
+Deploy manual:
 
 ```bash
 vercel deploy --prod
 ```
 
-## Source design
+## Sumber desain
 
-Original Figma file: https://www.figma.com/design/tinasPZQOAZGjm2rfiYyJd/Untitled
+File Figma asli: https://www.figma.com/design/tinasPZQOAZGjm2rfiYyJd/Untitled
 
-## Disclaimer
+## Penafian
 
-Independent UI/UX concept study. ShopeeFood and Shopee are trademarks of their respective owners; this showcase is not affiliated with or endorsed by them.
+Studi konsep UI/UX independen. ShopeeFood dan Shopee adalah merek dagang milik pemiliknya masing-masing; galeri ini tidak berafiliasi dengan maupun didukung oleh mereka.

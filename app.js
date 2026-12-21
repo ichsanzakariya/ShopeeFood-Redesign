@@ -6,42 +6,42 @@
   const bySlug = new Map(SCREENS.map((s) => [s.slug, s]));
 
   const CATS = {
-    all: { label: "All screens", color: "#F15736" },
-    home: { label: "Home & Discovery", color: "#F15736" },
-    restaurant: { label: "Restaurants & Menu", color: "#FF8A3D" },
-    cart: { label: "Cart & Checkout", color: "#E7A21C" },
-    orders: { label: "Orders & Support", color: "#2FA36B" },
-    account: { label: "Account", color: "#5B6CFF" }
+    all: { label: "Semua layar", color: "#F15736" },
+    home: { label: "Beranda & Jelajah", color: "#F15736" },
+    restaurant: { label: "Restoran & Menu", color: "#FF8A3D" },
+    cart: { label: "Keranjang & Checkout", color: "#E7A21C" },
+    orders: { label: "Pesanan & Dukungan", color: "#2FA36B" },
+    account: { label: "Akun", color: "#5B6CFF" }
   };
 
   const FLOWS = [
     {
-      cat: "home", num: "01", title: "Home & Discovery",
-      desc: "From the Shopee super-app entry point to search, curated shelves and craving chips — the whole browsing experience in 14 screens.",
+      cat: "home", num: "01", title: "Beranda & Jelajah",
+      desc: "Dari halaman utama super-app Shopee sampai pencarian, rak pilihan, dan chip ngidam — seluruh pengalaman menjelajah dalam 14 layar.",
       picks: ["beranda-1", "beranda-2", "cari-makanan", "promo", "semua-kategori"],
       color: "#F15736"
     },
     {
-      cat: "restaurant", num: "02", title: "Restaurants & Menu",
-      desc: "Six restaurant detail pages with dish hero photography, ratings, ETA, price and free-delivery badges.",
+      cat: "restaurant", num: "02", title: "Restoran & Menu",
+      desc: "Enam halaman detail restoran dengan foto hidangan, rating, estimasi waktu, harga, dan label gratis ongkir.",
       picks: ["ayam-geprek-hilal-gacor", "mie-gacoan", "sate-ayam-madura", "kopi-kenangan"],
       color: "#FF8A3D"
     },
     {
-      cat: "cart", num: "03", title: "Cart & Checkout",
-      desc: "Cart summary and delivery address confirmation before an order is placed.",
+      cat: "cart", num: "03", title: "Keranjang & Checkout",
+      desc: "Ringkasan keranjang dan konfirmasi alamat pengantaran sebelum pesanan dibuat.",
       picks: ["keranjang", "alamat-pengantaran"],
       color: "#E7A21C"
     },
     {
-      cat: "orders", num: "04", title: "Orders, Tracking & Support",
-      desc: "Active delivery, courier and restaurant chat, refund reasons and full order history.",
+      cat: "orders", num: "04", title: "Pesanan, Pelacakan & Bantuan",
+      desc: "Pengantaran aktif, chat kurir dan restoran, alasan pengembalian, serta riwayat pesanan lengkap.",
       picks: ["rincian-pesanan", "chat-resto", "isi-chat-resto", "pesanan-saya", "alasan-pengembalian"],
       color: "#2FA36B"
     },
     {
-      cat: "account", num: "05", title: "Account & Notifications",
-      desc: "Profile hub and grouped notification centre with the persistent bottom navigation.",
+      cat: "account", num: "05", title: "Akun & Notifikasi",
+      desc: "Pusat akun dan notifikasi terkelompok dengan navigasi bawah yang selalu tampil.",
       picks: ["saya", "notifikasi"],
       color: "#5B6CFF"
     }
@@ -86,12 +86,12 @@
           <div class="flow-copy">
             <div class="flow-top">
               <span class="flow-num">${f.num}</span>
-              <span class="flow-count">${count} screens</span>
+              <span class="flow-count">${count} layar</span>
             </div>
             <h3>${f.title}</h3>
             <p>${f.desc}</p>
             <button class="flow-link" type="button" data-flow="${f.cat}">
-              View this flow
+              Lihat alur ini
               <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </button>
           </div>
@@ -126,12 +126,12 @@
       const c = catOf(s.cat);
       const tall = s.h / s.w > 2.2;
       return `
-        <button class="screen-card${tall ? " is-tall" : ""}" type="button" data-slug="${s.slug}" style="animation-delay:${Math.min(i * 35, 420)}ms" aria-label="Open ${escapeHtml(s.title)} — ${escapeHtml(s.sub)}">
+        <button class="screen-card${tall ? " is-tall" : ""}" type="button" data-slug="${s.slug}" style="animation-delay:${Math.min(i * 35, 420)}ms" aria-label="Buka ${escapeHtml(s.title)} — ${escapeHtml(s.sub)}">
           <span class="screen-thumb">
             <img src="${imgUrl(s.slug)}" alt="${escapeHtml(s.title)} — ${escapeHtml(s.sub)}" loading="${i < 6 ? "eager" : "lazy"}" width="${s.w}" height="${s.h}" />
             <span class="screen-hover">
               <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14L21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
-              View full size
+              Lihat ukuran penuh
             </span>
           </span>
           <span class="screen-info">
@@ -334,9 +334,9 @@
           document.execCommand("copy");
           ta.remove();
         }
-        showToast("Link copied to clipboard");
+        showToast("Tautan disalin ke clipboard");
       } catch (err) {
-        showToast("Copy this page URL from the address bar");
+        showToast("Salin URL halaman ini dari bilah alamat");
       }
     });
   }
