@@ -282,6 +282,26 @@
     }, { passive: true });
   }
 
+  /* ---------------- Prototype fullscreen ---------------- */
+  const protoFull = $("#protoFull");
+  const protoFrame = $("#protoFrame");
+  if (protoFull && protoFrame) {
+    const syncProtoLabel = () => {
+      const on = !!document.fullscreenElement;
+      protoFull.setAttribute("aria-label", on ? "Keluar dari layar penuh" : "Tampilkan prototipe layar penuh");
+    };
+    protoFull.addEventListener("click", async () => {
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else if (protoFrame.requestFullscreen) await protoFrame.requestFullscreen();
+      } catch (err) {
+        showToast("Layar penuh tidak didukung browser ini");
+      }
+    });
+    document.addEventListener("fullscreenchange", syncProtoLabel);
+    syncProtoLabel();
+  }
+
   /* ---------------- Nav shadow ---------------- */
   const nav = $(".nav");
   if (nav) {
